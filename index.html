@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080808">
+<title>ModeSign — Geometry Dash visual editor</title>
+<style>
+:root{color-scheme:dark;--bg:#080808;--panel:#101010;--line:#303030;--muted:#929292;--white:#f4f4f4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--white);font:15px/1.55 Inter,Arial,sans-serif}
+a{color:inherit}.wrap{max-width:980px;margin:auto;padding:28px 20px 60px}
+nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}
+.brand{font-weight:800;letter-spacing:.16em}.version{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:4px 8px}
+.hero{padding:78px 0 56px}.eyebrow{font-size:11px;letter-spacing:.22em;color:var(--muted)}
+h1{font-size:clamp(42px,8vw,82px);line-height:.95;letter-spacing:-.07em;margin:18px 0}
+.hero p{max-width:560px;color:#aaa;font-size:17px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 17px;border:1px solid #eee;text-decoration:none;font-weight:700}
+.btn.primary{background:#f4f4f4;color:#080808}.btn.secondary{border-color:#444;color:#ddd}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0 56px}
+.card{border:1px solid var(--line);padding:18px;background:var(--panel);min-height:130px}
+.card b{display:block;margin-bottom:8px}.card p{margin:0;color:var(--muted);font-size:13px}
+h2{font-size:18px;letter-spacing:.02em}.download{border-top:1px solid var(--line);padding-top:26px}
+.status{font-size:13px;color:var(--muted);margin-top:14px}
+footer{border-top:1px solid var(--line);margin-top:55px;padding-top:18px;color:var(--muted);font-size:12px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding:55px 0 38px}.wrap{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body><div class="wrap">
+<nav><div class="brand">MODESIGN</div><div class="version">GEODE 5.11.2 / GD 2.2081</div></nav>
+<section class="hero">
+<div class="eyebrow">GEOMETRY DASH / VISUAL CUSTOMIZATION</div>
+<h1>DESIGN<br>WITHOUT LIMITS.</h1>
+<p>Чёрно-белая рабочая область для визуального оформления Geometry Dash. Проект рассчитан на Windows и Android.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/tatarhost/modesign/actions">СКАЧАТЬ СБОРКУ</a>
+<a class="btn secondary" href="https://github.com/tatarhost/modesign">ИСХОДНЫЙ КОД</a>
+</div>
+</section>
+<section class="grid">
+<div class="card"><b>01 / TEXTURE PACKS</b><p>Пользовательские текстуры объектов и декора — в разработке.</p></div>
+<div class="card"><b>02 / BACKGROUNDS</b><p>Собственный статичный или анимированный фон — в разработке.</p></div>
+<div class="card"><b>03 / AUTO DESIGN</b><p>Автоматическое распределение текстур по типам объектов — в разработке.</p></div>
+</section>
+<section class="download">
+<h2>DOWNLOADS</h2>
+<p class="status">Сборки появляются после успешного прохождения GitHub Actions. Открой последнюю сборку и скачай артефакт <b>ModeSign-Geode-Windows-Android</b>.</p>
+<div class="actions">
+<a class="btn primary" href="https://github.com/tatarhost/modesign/actions">ОТКРЫТЬ ПОСЛЕДНЮЮ СБОРКУ</a>
+<a class="btn secondary" href="https://github.com/tatarhost/modesign/releases">РЕЛИЗЫ</a>
+</div>
+</section>
+<footer>MODESIGN · TATARHOST · OPEN SOURCE PROJECT · NOT AFFILIATED WITH ROBTOP</footer>
+</div></body></html>
